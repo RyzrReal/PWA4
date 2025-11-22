@@ -17,5 +17,9 @@ def home():
 def all_routes(path):
     return redirect('/')
 
+@app.route('/top5')
+def top5():
+    return render_template('top5.html')
+
 if __name__ == "__main__":
     app.run(port=port, debug=True)
