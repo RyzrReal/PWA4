@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@600&display=swap');
+* {
+box-sizing: border-box;
+}
+
+html {
+height: 100%;
+display: block;
+}
+
+
+body {
+margin: 0;
+background-color: #b6651fca;
+background-image: url('images/wood.svg');
+background-size: cover;
+color: #5e7161;
+font-family: 'Inter', sans-serif;
+font-size: 18px;
+color: #ffffff;
+}
+
+nav {  
+display: flex;
+background-color: #000000;
+opacity: 70%;
+}
+nav a {  
+color: white;  
+padding: auto auto;  
+text-decoration: none;  
+text-align: center;
+}
+nav a:hover { /* Creates a hover affect when cursor is over a link */
+background-color: rgb(200, 198, 201);
+}
+
+nav ul {
+display: flex;
+gap: 30;
+padding: 0;
+margin: 0;
+list-style: none;
+}
+
+nav li {
+margin: 0 15px;
+}
+
+h1 {
+width: auto;
+font-size: 50px;
+text-align: left;
+line-height: 48px;
+font-weight: 600;
+text-shadow: 4px 4px 4px #000000;
+color: #ffffff;
+margin-top: 40px; 
+margin-bottom: auto;
+margin-left: 10px;           
+}
+.hero {
+font-size: auto;
+color: black;
+line-height: 2;
+margin-left: 20;
+text-align: left;
+margin-left: 20px;
+margin-top: 20px;
+}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+.containerr {
+max-width: 800px;
+margin: 0px;
+padding: 0px;
+}
+a {
+text-decoration: none;
+color: inherit; 
+}
+a:hover {   /* Creates a hover affect when cursor is over a link */
+opacity: 0.8; 
+}
+
+.books-row {
+display: flex;
+flex-direction: row;  
+gap: 20px;            
+justify-content: center;
+align-items: center;  
+margin-top: 100px;
+}
+.book-w-image {
+display: flex;
+flex-direction: row;
+align-items: center;
+text-align: center;
+color: white;
+text-shadow: 2px 2px 2px #000;
+}
+
+.book-w-image img {
+width: 100px;
+height: auto;
+border-radius: 4px;
+box-shadow: 4px 4px 4px #000;
+margin-bottom: 8px;
+}
+
+.book-w-image p {
+margin: 0;
+font-size: 16px;
+}
+
+.odys {
+display: flex;
+flex-direction: row;
+align-items: center;
+text-align: center;
+color: white;
+text-shadow: 2px 2px 2px #000;
+}
+
+.odys img {
+width: 200px;
+height: auto;
+border-radius: 4px;
+box-shadow: 4px 4px 4px #000;
+margin-bottom: 8px;
+}
+
+.odys p {
+margin: 0;
+font-size: 16px;
+}
+                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             

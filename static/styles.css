@@ -8,24 +8,18 @@ html {
     display: block;
 }
 
+
 body {
     margin: 0;
-    background-color: #8ca36a;
+    background-color: #b6651fca;
+    background-image: url('images/wood.svg');
+    background-size: cover;
     color: #5e7161;
     font-family: 'Inter', sans-serif;
     font-size: 18px;
-    color: #9b9ca1;
+    color: #ffffff;
 }
 
-.flares {
-    z-index: 0;
-    width: 100%;
-    height: 100vh;
-    overflow: hidden;
-    background-image: linear-gradient(#3be1e1,transparent);
-    position: absolute;
-    top: 0;
-}
 
 
 .container {
@@ -36,11 +30,10 @@ body {
     flex-direction: column;
 
     width: 100%;
-    height: 100vh;
-    max-width: 1223px;
-    padding-left: 24px;
-    padding-right: 24px;
-
+    height: 47vh;
+    max-width: auto;
+    padding-left: auto;
+    padding-right: auto;
     margin-left: auto;
     margin-right: auto;
 
@@ -55,21 +48,29 @@ body {
 .logo {
     width: 100%;
     text-align: center;
-    margin-top: 60px
+    margin-top: 70px
 }
 
 
-h1 {
+
+
+
+h2 {
     width: auto;
     font-size: 40px;
     line-height: 48px;
     font-weight: 600;
-    color: #fff
+    text-align: left;
+    text-shadow: 4px 4px 4px #000000;
+    color: #ffffff;
+    
 }
 
 .hide-mobile {
     display: none;
 }
+
+
 
 @media screen and (min-width: 991px) {
     .hide-mobile {

@@ -3,30 +3,58 @@
 <head>
     <meta content="width=device-width, initial-scale=1" name="viewport">
     <link rel="icon" href="/static/favicon.png">
-    <link href="static/styles.css" rel="stylesheet" type="text/css" />
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
-</head>
-
-<body>
+    <link rel="stylesheet" href="/static/top5.css">
     
 
-    <div class="container">
-        <div class="hero">
-
-            <h1>The Book Catalouge.</h1>
-            <p>By Ryan Nesbit</p>
-        </div>
-        <div class="logo">
-            <img src="static/images/logo.svg" loading="lazy" alt="">
-
-        </div>
-    </div>
 
     <nav>
         <ul>
             <li><a href="{{ url_for('home') }}">Home</a></li>
-            <li><a href="{{ url_for('top5') }}">Top 5</a></li>
+            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li>
+            <li><a href="{{ url_for('az') }}">A - Z</a></li>
         </ul>
     </nav>
 
+    <div class="hero">
+        <h1>Best Sellers</h1>
+    </div>
+
+</head>
+
+<body>
+    <div class="books-layout">
+        <div class="left-column">
+            <div class="book-w-image">
+                <a href="{{ url_for('ATOTC_blurb') }}">
+                    <img src="/static/images/ATOTC.jpg" alt="ATOTC">
+                    <p>2nd: A Tale of Two Cities<br>Charles Dickens</p>
+                </a>
+            </div>
+            <div class="book-w-image">
+                <a href="{{ url_for('TLOTR_blurb') }}">
+                    <img src="/static/images/TLOTR.jpg" alt="TLOTR">
+                    <p>3rd: The Lord of the Rings<br>J.R.R Tolkien</p>
+                </a>
+            </div>
+            <div class="book-w-image">
+                <a href="{{ url_for('hpatss_blurb') }}">
+                    <img src="/static/images/HPATSS.jpg" alt="HPATSS">
+                    <p>4th: Harry Potter and the Sorcerer`Lewis Carrolls Stone<br>J.K Rowling</p>
+                </a>
+            </div>
+            <div class="book-w-image">
+                <a href="{{ url_for('AIW_blurb') }}">
+                    <img src="/static/images/AIW.jpg" alt="AIW">
+                    <p>5th: Alice`s Adventures in Wonderland<br>Lewis Carroll</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="firstbook">
+            <a href="{{ url_for('dq_blurb') }}">
+                <img src="/static/images/DQ.jpg" alt="DQ">
+                <p>TOP SELLER: Don Quixote<br>Miguel de Cervantes</p>
+            </a>
+        </div>
+    </div>
 </body>

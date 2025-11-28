@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="icon" href="/static/favicon.png">
+    <meta charset="UTF-8">
+    <title>A-Z Catalogue</title>
+    <link rel="stylesheet" href="/static/az.css">
+               
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li>
+            <li><a href="{{ url_for('top5') }}">Top Sellers</a></li>
+        </ul>
+    </nav>
+
+
+</head>
+<body>
+<h1>Books A-Z</h1>
+
+<div class="booksinfo">
+<div id="books-container">
+{% for book in books %}
+<div class="book {% if loop.first %}active{% endif %}">
+<img src="{{ book['cover'] }}" alt="{{ book['name'] }}">
+<p><strong>{{ book['name'] }}</strong></p>
+<p>Genre: {{ book['genre'] }}</p>
+<p>Released: {{ book['releasedate'] }}</p>
+<p>Written By: {{book['author']}}</p>
+</div>
+{% endfor %}
+</div>
+</div>
+
+<div class = "button"> 
+    <button id="last-btn">Last Book</button>
+    <button id="next-btn">Next Book</button>
+</div>
+
+
+  
+    <script>
+        const books = document.querySelectorAll('.book');
+        let currentIndex = 0;
+        document.getElementById('next-btn').addEventListener('click', () => {
+        books[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex + 1) % books.length;
+        books[currentIndex].classList.add('active');
+        });
+        document.getElementById('last-btn').addEventListener('click', () => {
+        books[currentIndex].classList.remove('active');
+        currentIndex = (currentIndex - 1 + books.length) % books.length;
+        books[currentIndex].classList.add('active')
+        });
+    </script>
+
+</body>
+

@@ -1,5 +1,6 @@
 import os
 from flask import Flask, send_from_directory, render_template, redirect
+import _sqlite3
 
 app = Flask(__name__)
 
@@ -21,5 +22,58 @@ def all_routes(path):
 def top5():
     return render_template('top5.html')
 
+
+@app.route('/Selectedpicks')
+def selectedpicks():
+    return render_template('Selectedpicks.html')
+
+@app.route("/blurb/don-quixote")
+def dq_blurb():
+    return render_template("Blurbs/DQ.html")
+
+@app.route("/blurb/hpatss")
+def hpatss_blurb():
+    return render_template("Blurbs/HPATSS.html")
+
+@app.route("/blurb/TLOTR")
+def TLOTR_blurb():
+    return render_template("Blurbs/TLOTR.html")
+
+@app.route("/blurb/ATOTC")
+def ATOTC_blurb():
+    return render_template("Blurbs/ATOTC.html")
+
+
+@app.route("/blurb/AIW")
+def AIW_blurb():
+    return render_template("Blurbs/AIW.html")
+
+@app.route("/blurb/selectedpicksblurb/odyssey")
+def odyssey_blurb():
+    return render_template("Blurbs/Selectedpicksblurb/odyssey.html")
+
+@app.route("/blurb/selectedpicksblurb/iliad")
+def iliad_blurb():
+    return render_template("Blurbs/Selectedpicksblurb/iliad.html")
+
+@app.route("/blurb/selectedpicksblurb/IT")
+def IT_blurb():
+    return render_template("Blurbs/Selectedpicksblurb/IT.html")
+
 if __name__ == "__main__":
     app.run(port=port, debug=True)
+
+def get_books():
+    import sqlite3
+    conn = sqlite3.connect("database/books.db")  
+    conn.row_factory = sqlite3.Row               
+    cur = conn.cursor()
+    cur.execute("SELECT * FROM books ORDER BY BookId ASC")
+    books = cur.fetchall()
+    conn.close()
+    return books
+
+@app.route("/az")
+def az():
+    books = get_books()
+    return render_template("az.html", books=books)

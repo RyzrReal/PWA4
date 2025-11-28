@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<head>
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <link rel="icon" href="/static/favicon.png">
+    <link rel="stylesheet" href="/static/selectedpicks.css">
+    
+
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('top5') }}">Best Sellers</a></li>
+            <li><a href="{{ url_for('az') }}>" >A - Z</a></li>
+        </ul>
+    </nav>
+    
+    <div class="hero">
+        <h1>Selected Picks.</h1>
+    </div>
+
+</head>
+
+<body>
+    <div>
+        <div class = "books-row">    
+            <div class="book-w-image">
+                <a href="{{ url_for('iliad_blurb') }}">
+                    <img src="/static/images/selectedpickspics/TheIliad.jpg" alt="ATOTC">
+                    <p>The Iliad <br> Homer </p>
+                </a>
+            </div>
+            <div class="odys">
+                <a href="{{ url_for('odyssey_blurb') }}">
+                    <img src="/static/images/selectedpickspics/ody.jpg" alt="Odyssey">
+                    <p>The Odyssey <br> Homer</p>
+                </a>
+            </div>
+            <div class="book-w-image">
+                <a href="{{ url_for('IT_blurb') }}">
+                    <img src="/static/images/selectedpickspics/IT.jpg" alt="IT">
+                    <p>IT <br> Steven King</p>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>

@@ -1,0 +1,91 @@
+ 
+.book {
+    display: none;   
+}
+.book.active {
+    display: block;
+}
+
+
+body {
+    margin: 0;
+    background-color: #b6651fca;
+    background-image: url('images/wood.svg');
+    background-size: cover;
+    color: #5e7161;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.booksinfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.booksinfo img{
+    width: 130px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px #000000;
+        }
+
+.booksinfo p{
+    margin-left: 10px;
+}
+
+nav {  
+display: flex;
+background-color: #000000;
+opacity: 70%;
+}
+nav a {  
+color: white;  
+padding: auto auto;  
+text-decoration: none;  
+text-align: center;
+}
+nav a:hover { /* Creates a hover affect when cursor is over a link */
+background-color: rgb(200, 198, 201);
+}
+
+nav ul {
+display: flex;
+gap: 30;
+padding: 0;
+margin: 0;
+list-style: none;
+}
+
+nav li {
+margin: 0 15px;
+}
+
+
+
+
+#last-btn {
+    left: 20px;
+}
+
+
+#next-btn {
+    left: 150px;
+}
+
+.button {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;  
+    text-shadow: 4px 4px 4px #000000;
+
+}
+#next-btn, #last-btn {
+    position: static;    
+    margin: 0 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+}

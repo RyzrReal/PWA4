@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<link rel="icon" href="/static/favicon.png">
+
+
+<style>
+
+    * {
+    box-sizing: border-box;
+    }
+
+    html {
+        height: 100%;
+        display: block;
+    }
+
+
+    body {
+            margin: 0;
+            background-color: #4d4d4dca;
+            background-image: url('/static/images/grad.svg');
+            background-size: cover;
+            color: #5e7161;
+            font-family: 'Times New Roman', Times, serif; 
+            text-shadow: 4px 4px 4px #7c7c7c;
+            font-size: 16px;
+            color: #ffffff;
+            margin-left: 10px;
+        }
+
+
+    nav {  
+            display: flex;
+            background-color: #000000;
+            opacity: 70%;
+        }
+        nav a {  
+        color: white;  
+        padding: auto auto;  
+        text-decoration: none;  
+        text-align: center;
+        }
+
+        nav a:hover {
+            background-color: rgb(156, 60, 60);
+        }
+
+        nav ul {
+             display: flex;
+             gap: 30;
+             padding: 0;
+             margin: 0;
+             list-style: none;
+        }
+    
+        nav li {
+            margin: 0 15px
+        }
+
+        .hero img{
+            width: 200px;
+        }
+
+    </style>
+
+<body>
+    <div class="hero">
+        <h1>IT.</h1>
+        <p>The epic tale of Odysseus and his ten-year journey home after the Trojan War forms one of the earliest and greatest works of Western literature. Confronted by natural and supernatural threats - shipwrecks, battles, monsters and the implacable enmityof the sea-god Poseidon - Odysseus must test his bravery and native cunning to the full if he is to reach his homeland safely and overcome the obstacles that, even there, await him.</p> <!--desc of boook-->
+        <img src="/static/images/selectedpickspics/IT.jpg" alt="Odys"> <!-- displays book cover -->
+            <p>Written by Stephen King<br>1986</p> <!-- title and author of book -->
+            </a>
+    
+    </div>
+
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('selectedpicks') }}">Back</a></li>
+        </ul>
+    </nav>
+
+</body>

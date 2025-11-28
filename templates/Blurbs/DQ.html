@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<link rel="icon" href="/static/favicon.png">
+
+
+<style>
+
+    * {
+    box-sizing: border-box;
+    }
+
+    html {
+        height: 100%;
+        display: block;
+    }
+
+
+    body {
+            margin: 0;
+            background-color: #4d4d4dca;
+            background-image: url('/static/images/grad.svg');
+            background-size: cover;
+            color: #5e7161;
+            font-family: 'Times New Roman', Times, serif; 
+            text-shadow: 4px 4px 4px #7c7c7c;
+            font-size: 16px;
+            color: #ffffff;
+            margin-left: 10px;
+        }
+
+
+    nav {  
+            display: flex;
+            background-color: #000000;
+            opacity: 70%;
+        }
+        nav a {  
+        color: white;  
+        padding: auto auto;  
+        text-decoration: none;  
+        text-align: center;
+        }
+
+        nav a:hover {
+            background-color: rgb(156, 60, 60);
+        }
+
+        nav ul {
+             display: flex;
+             gap: 30;
+             padding: 0;
+             margin: 0;
+             list-style: none;
+        }
+    
+        nav li {
+            margin: 0 15px
+        }
+
+        .hero img{
+            width: 200px;
+        }
+
+    </style>
+
+<body>
+    <div class="hero">
+        <h1>The Book Catalouge.</h1>
+        <p>When an aging gentleman becomes so enamored with tales of chivalry that he believes himself a knight-errant destined for glorious adventure, he sets forth to right wrongs, battle giants (or perhaps windmills), and win fame in the name of his beloved Dulcinea. What unfolds is far more than mere comedy or satire—it is nothing less than the birth of the modern novel, a work of such richness and complexity that each reading reveals new facets of Cervantes' genius.</p> <!--desc of boook-->
+        <img src="/static/images/DQ.jpg" alt="DQ"> <!-- displays book cover -->
+            <p>Harry Potter and the Sorcerers Stone<br> Written by J.K Rowling</p> <!-- title and author of book -->
+            </a>
+    
+    </div>
+
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('top5') }}">Back</a></li>
+        </ul>
+    </nav>
+
+</body>
