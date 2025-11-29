@@ -11,6 +11,7 @@
             <li><a href="{{ url_for('home') }}">Home</a></li>
             <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li>
             <li><a href="{{ url_for('top5') }}">Top Sellers</a></li>
+            <li><a href="{{ url_for('genre')}}">Genres</a></li>
         </ul>
     </nav>
 
@@ -19,19 +20,28 @@
 <body>
 <h1>Books A-Z</h1>
 
+
 <div class="booksinfo">
-<div id="books-container">
-{% for book in books %}
-<div class="book {% if loop.first %}active{% endif %}">
-<img src="{{ book['cover'] }}" alt="{{ book['name'] }}">
-<p><strong>{{ book['name'] }}</strong></p>
-<p>Genre: {{ book['genre'] }}</p>
-<p>Released: {{ book['releasedate'] }}</p>
-<p>Written By: {{book['author']}}</p>
+    <div id="books-container">
+        {% for book in books %}
+            <div class="book {% if loop.first %}active{% endif %}">
+
+                <a href="{{ url_for('book_blurb', book_url=book['url']) }}">
+                    <img src="{{ book['cover'] }}" alt="{{ book['name'] }}">
+                </a>
+                <p><strong>
+                    <a href="{{ url_for('book_blurb', book_url=book['url']) }}">
+                        {{ book['name'] }}
+                    </a>
+                </strong></p>
+                <p>Genre: {{ book['genre'] }}</p>
+                <p>Released: {{ book['releasedate'] }}</p>
+                <p>Written By: {{ book['author'] }}</p>
+            </div>
+        {% endfor %}
+    </div>
 </div>
-{% endfor %}
-</div>
-</div>
+
 
 <div class = "button"> 
     <button id="last-btn">Last Book</button>

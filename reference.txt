@@ -11,12 +11,19 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Alig
 https://design.dev/guides/css-centering
 https://www.geeksforgeeks.org/python/templating-with-jinja2-in-flask
 https://www.pythontutorials.net/flask/using-jinja2-templates-in-flask
-
+https://flask.palletsprojects.com/en/stable/templating/
+https://codingnomads.com/python-flask-jinja-template-jinja2
+https://www.w3schools.com/js/js_htmldom_eventlistener.asp
+https://www.tutorialrepublic.com/javascript-tutorial/javascript-event-listeners.php
+https://www.javascripttutorial.net/javascript-dom/javascript-events/
+https://www.digitalocean.com/community/tutorials/how-to-use-an-sqlite-database-in-a-flask-application
 
 texture/images:
 https://www.freepik.com/free-vector/realistic-wood-texture-design_22378669.htm#fromView=keyword&page=1&position=4&uuid=2edbb790-43fb-46f6-a0d4-c9c36b8583f0&query=Wood+plank+texture
 
 information:
+
+https://www.goodreads.com/book/show/77265004-the-iliad?ref=nav_sb_ss_1_9
 https://markmanson.net/best-books/best-selling-books-all-time
 https://www.amazon.com.au/Don-Quixote-Rebirth-Special-Annotated/dp/B0F4RHF55R/ref=sr_1_1_sspa?crid=14PMA08LZEKXN&dib=eyJ2IjoiMSJ9.6V6RvFD1Iws5FU0NBsBVivVzUtaIw2Ap4qs6IgF2Cx6pVbkSHYgrJfWEGxTTwXNoxcZQtN25CPBdpW1xxSxv0zD_p_kvrM9usYvTq_fIJN7gtL5DXqRgVd-qtkEtBDKokxu-t6XyZGmPfGRkpp6xketWbWpjE5Tx3an3AjDqWT7LEUQWHNBCfv-337mbho3mVvfKcuKbxDP2SI2vvgh9SLNn0RhYjIj5lf78McS_wT4j8TQILmCLzWMQode6CquzG8c7Hl7xgsMih1EYybe0Dvfu35t1fJaSz_HQTL2Dzko.XFlTCQ_ssbD_eCkZgXIict3qKulL_avXa8Pr9nQIZeQ&dib_tag=se&keywords=don+quixote&qid=1764036371&sprefix=don+qu%2Caps%2C284&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1
 https://www.amazon.com.au/Odyssey-Homer/dp/0140449116/ref=sr_1_4?adgrpid=138071258358&dib=eyJ2IjoiMSJ9.irM6fqFqzFe4Wgxwfbp1qCppeQ1EMk-phYIAJ1yiGhp3bq1k0y7RPVjusglU79fdXPpU8AW_meGDzhmUJc3e1xFGIpRhM_wh9BucxFMpRh5vWk1qtMNt5uxY0VvcXcHDPN4rAo2aq6tT7GYh72jkUsU90_CuDHYm87ArQIaI4MxTbqPU4iqLnoBJj-fXZQgSoq_hC2qLdG8ZJDB_Oyrdzycl14DueeLSeM0SXiQzwOi6NhqqjQGqW4cCUlzf_7dTDLKz-Vtuy8OddWqG50uN_JGs400cea-4vs0aiDg0n70.4GLD5ZvK66mXWDe0POLI1kMUF_iBWYjDEQ1FfWrbc_o&dib_tag=se&hvadid=600638295516&hvdev=c&hvlocphy=9189730&hvnetw=g&hvqmt=e&hvrand=2185895725963937272&hvtargid=kwd-352537542375&hydadcr=16249_13362&keywords=amazon+the+odyssey&mcid=9776e485a4873d138a42ebea640634e1&qid=1764056572&sr=8-4
@@ -40,3 +47,8 @@ https://www.goodreads.com/book/show/16793.Stardust
 https://www.goodreads.com/book/show/1381.The_Odyssey
 https://www.goodreads.com/book/show/24770.Uglies
 https://www.goodreads.com/book/show/5805.V_for_Vendetta
+https://www.goodreads.com/book/show/6689.James_and_the_Giant_Peach?ref=nav_sb_ss_1_25
+https://www.goodreads.com/book/show/19543.Where_the_Wild_Things_Are
+https://www.amazon.com.au/X-Novel-Ilyasah-Shabazz/dp/0763690929
+
+

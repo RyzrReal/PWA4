@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<link rel="icon" href="/static/favicon.png">
+
+
+<style>
+
+    * {
+    box-sizing: border-box;
+    }
+
+    html {
+        height: 100%;
+        display: block;
+    }
+
+
+    body {
+            margin: 0;
+            background-color: #4d4d4dca;
+            background-image: url('/static/images/grad.svg');
+            background-size: cover;
+            color: #5e7161;
+            font-family: 'Times New Roman', Times, serif; 
+            text-shadow: 4px 4px 4px #7c7c7c;
+            font-size: 16px;
+            color: #ffffff;
+            margin-left: 10px;
+        }
+
+
+        .book img{
+            width: 200px;
+        }
+
+    </style>
+
+<h1>{{ book['name'] }}</h1>
+<div class="book">
+<img src="{{ book['cover'] }}" alt="{{ book['name'] }}">
+    <p><strong>Genre:</strong> {{ book['genre'] }}</p>
+    <p><strong>Released:</strong> {{ book['releasedate'] }}</p>
+    <p><strong>Author:</strong> {{ book['author'] }}</p>
+    <p><strong>Description:</strong> {{ book['blurb'] }}</p>
+</div>
+<a href="{{ url_for('genre', uh=uh) }}">

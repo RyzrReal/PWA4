@@ -1,6 +1,7 @@
 import os
 from flask import Flask, send_from_directory, render_template, redirect
-import _sqlite3
+import sqlite3
+from flask import request
 
 app = Flask(__name__)
 
@@ -39,9 +40,9 @@ def hpatss_blurb():
 def TLOTR_blurb():
     return render_template("Blurbs/TLOTR.html")
 
-@app.route("/blurb/ATOTC")
-def ATOTC_blurb():
-    return render_template("Blurbs/ATOTC.html")
+@app.route("/blurb/ATOTCC")
+def ATOTCC_blurb():
+    return render_template("Blurbs/ATOTCC.html")
 
 
 @app.route("/blurb/AIW")
@@ -77,3 +78,21 @@ def get_books():
 def az():
     books = get_books()
     return render_template("az.html", books=books)
+
+@app.route("/blurb/<book_url>")
+def book_blurb(book_url):
+    conn = sqlite3.connect("database/books.db")
+    conn.row_factory = sqlite3.Row
+    cur = conn.cursor()
+    cur.execute("SELECT * FROM books WHERE url = ?", (book_url,))
+    book = cur.fetchone()
+    conn.close()
+
+    if book:
+        return render_template("blurb.html", book=book)
+    else:
+        return "not avalible"
+
+@app.route("/genre")
+def genre():
+    return render_template("genre.html")
