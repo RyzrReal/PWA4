@@ -35,9 +35,9 @@
                         {{ book['name'] }}
                     </a>
                 </strong></p>
-                <p>Genre: {{ book['genre'] }}</p>
-                <p>Released: {{ book['releasedate'] }}</p>
-                <p>Written By: {{ book['author'] }}</p>
+                <p>Genre: {{ book['genre'] }}</p> <!--Displays the genre based on book showing-->
+                <p>Released: {{ book['releasedate'] }}</p> <!--Displays the release datee  based on book showing-->
+                <p>Written By: {{ book['author'] }}</p> <!--Displays the authro based on book showing-->
             </div>
         {% endfor %}
     </div>
@@ -52,19 +52,19 @@
 
   
     <script>
-        const books = document.querySelectorAll('.book');
-        let currentIndex = 0;
-        document.getElementById('next-btn').addEventListener('click', () => {
-        books[currentIndex].classList.remove('active');
+        const books = document.querySelectorAll('.book'); <!--Selects all book info-->
+        let currentIndex = 0; /*tracks which book is active*/
+        document.getElementById('next-btn').addEventListener('click', () => { /*moves to next book in list*/
+        books[currentIndex].classList.remove('active'); /*hides book that is showing*/
         currentIndex = (currentIndex + 1) % books.length;
-        books[currentIndex].classList.add('active');
+        books[currentIndex].classList.add('active'); /*Shows new book*/
         });
         document.getElementById('last-btn').addEventListener('click', () => {
-        books[currentIndex].classList.remove('active');
-        currentIndex = (currentIndex - 1 + books.length) % books.length;
-        books[currentIndex].classList.add('active')
+        books[currentIndex].classList.remove('active');/*hides book that is showing*/
+        currentIndex = (currentIndex - 1 + books.length) % books.length; /*moves to last book in list*/
+        books[currentIndex].classList.add('active') /*Shows new book*/
         });
     </script>
-
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
 

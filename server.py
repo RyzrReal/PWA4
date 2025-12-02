@@ -130,3 +130,7 @@ def genrebook_blurb(book_url):
     else:
         return "not availble"
 
+
+@app.route('/sw.js')
+def service_worker():
+    return send_from_directory('static', 'sw.js')

@@ -1,9 +1,9 @@
-let swRegistration = null;
 
-if ("serviceWorker" in book-pwa) {
-  book-pwa.serviceWorker
-    .register("./book-pwa/sw.js")
-    .then((reg) => {
-      swRegistration = reg;
-    });
+if ("serviceWorker" in navigator) {
+
+  navigator.serviceWorker.register('/sw.js')
+  .then((reg) => console.log('service worker registered', reg))
+  .catch((err) => console.log('service worker registered', err)) 
+
 }
+

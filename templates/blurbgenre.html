@@ -34,12 +34,18 @@
 
     </style>
 
+
 <h1>{{ book['name'] }}</h1>
+
+<body>
 <div class="book">
 <img src="{{ book['cover'] }}" alt="{{ book['name'] }}">
-    <p><strong>Genre:</strong> {{ book['genre'] }}</p>
-    <p><strong>Released:</strong> {{ book['releasedate'] }}</p>
-    <p><strong>Author:</strong> {{ book['author'] }}</p>
-    <p><strong>Description:</strong> {{ book['blurb'] }}</p>
+    <p><strong>Genre:</strong> {{ book['genre'] }}</p> <!--Displays the genre based on book pressed-->
+    <p><strong>Released:</strong> {{ book['releasedate'] }}</p> <!--Displays the release date based on book pressed-->
+    <p><strong>Author:</strong> {{ book['author'] }}</p> <!--Displays the author based on book pressed-->
+    <p><strong>Description:</strong> {{ book['blurb'] }}</p> <!--Displays the book based on which one wsa pressed-->
 </div>
 <a href="{{ url_for('genre') }}">Back to Genre</a>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>

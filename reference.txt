@@ -21,6 +21,11 @@ https://www.geeksforgeeks.org/python/generating-dynamic-urls-in-flask/
 https://codezup.com/simplifying-flask-routing-with-dynamic-url-parameters/
 https://www.youtube.com/watch?v=mCy52I4exTU
 https://runebook.dev/en/articles/jinja/templates/index/jinja-filters.groupby
+https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Tutorials/js13kGames/Offline_Service_workers
+https://gist.github.com/kosamari/7c5d1e8449b2fbc97d372675f16b566e
+https://codezup.com/creating-a-progressive-web-app-with-flask-and-service-workers
+https://www.geeksforgeeks.org/javascript/service-workers-in-javascript
+https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers
 
 texture/images:
 https://www.freepik.com/free-vector/realistic-wood-texture-design_22378669.htm#fromView=keyword&page=1&position=4&uuid=2edbb790-43fb-46f6-a0d4-c9c36b8583f0&query=Wood+plank+texture

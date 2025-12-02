@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+
 <head>
 
     <link rel="icon" href="/static/favicon.png">
@@ -35,17 +35,18 @@
 <body>
     <h1>Genre</h1>
 
-    {% set current_genre = None %}
-    {% for book in books %}
-        {% if book.Genre != current_genre %}
-            <a href="{{ url_for('genrebook_blurb', book_url=book['url']) }}">
+    {% set current_genre = [] %}
+    {% for book in books %} <!--Goes through each book in the db-->
+        {% if book.Genre not in current_genre %} <!--stops repeating the genres-->
                 <div class="genre">{{ book.Genre }}</div>
-            </a>
-            {% set current_genre = book.Genre %}
+            {% set _ = current_genre.append(book.Genre) %} <!--Adds the genre to the genre list-->
         {% endif %}
         <div class="book">
-            <strong>{{ book.name }}</strong> <!--Boldens the text--> by {{ book.Author }} <!--Displays the author-->
+            <a href="{{ url_for('genrebook_blurb', book_url=book['url']) }}"> <!--Links to the blurb page-->
+                <strong>{{ book.name }}</strong> <!--Boldens the text--> by {{ book.Author }} <!--Displays the author-->
+            </a>
         </div>
     {% endfor %}
+
+        <script src="{{ url_for('static', filename='app.js') }}"></script>
 </body>
-</html>
