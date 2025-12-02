@@ -1,10 +1,51 @@
-<body>
-  <p>This feature hasnt been added (I cant figure it out)</p>
+<!DOCTYPE html>
+<html>
+<head>
 
-  
+    <link rel="icon" href="/static/favicon.png">
+    <meta charset="UTF-8">
+    <title>Book Catalogue</title>
+    <link rel="stylesheet" href="/static/top5.css">
+
     <nav>
         <ul>
-            <li><a href="{{ url_for('home') }}">Home</a></li>
-        </ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li> <!--Takes user to the home page-->
+            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li> <!--Takes user to the Selected Picks page-->
+            <li><a href="{{ url_for('az') }}">A - Z</a></li> <!--Takes user to the A - Z page-->
+            <li><a href="{{ url_for('top5') }}">Best Sellers</a></li> <!--Takes user to the Best Sellers page-->
+            <li><a href="{{ url_for('about') }}">About</a></li> <!--Takes user to the About page-->  
+        </ul> 
     </nav>
+
+
+    <title>Book Catalogue</title>
+    <style>
+        .genre {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-top: 20px;
+            border-bottom: 2px solid #ccc;
+        }
+        .book {
+            margin-left: 20px;
+            padding: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Genre</h1>
+
+    {% set current_genre = None %}
+    {% for book in books %}
+        {% if book.Genre != current_genre %}
+            <a href="{{ url_for('genrebook_blurb', book_url=book['url']) }}">
+                <div class="genre">{{ book.Genre }}</div>
+            </a>
+            {% set current_genre = book.Genre %}
+        {% endif %}
+        <div class="book">
+            <strong>{{ book.name }}</strong> <!--Boldens the text--> by {{ book.Author }} <!--Displays the author-->
+        </div>
+    {% endfor %}
 </body>
+</html>

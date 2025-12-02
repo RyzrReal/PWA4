@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<head>
+
+    <nav>
+        <ul>
+
+            <li><a href="{{ url_for('top5') }}">Best Sellers</a></li> <!--Takes user to the Best Sellers page-->
+            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li> <!--Takes user to the Selected Picks page-->
+            <li><a href="{{ url_for('az') }}">A - Z</a></li> <!--Takes user to the A - Z page-->
+            <li><a href="{{ url_for('genre') }}">Genres</a></li> <!--Takes user to the genres page-->
+        </ul>
+    </nav>
+
+    <h1>About Page</h1>
+
+
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <link rel="icon" href="/static/favicon.png">
+    <link href="static/top5.css" rel="stylesheet" type="text/css" />
+    
+</head>
+
+<body>
+    
+
+    <div class="container">
+        <div class="logo">
+            <img src="/static/images/logo.png" alt="Logo">
+        </div>
+    </div>
+    <style>
+       
+        /*Styles everything displayed on the page that is different from imported templtlae*/
+        nav {  
+        display: flex;
+        background-color: #000000;
+        opacity: 70%;
+        }
+        nav a {  
+        color: white;  
+        padding: auto auto;  
+        text-decoration: none;  
+        text-align: center;
+        }
+
+        nav a:hover { /* Creates a hover affect when cursor is over a link */
+            background-color: rgb(200, 198, 201);
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+            
+        nav li {
+            margin: 0 15px;
+        }
+
+
+        .container {
+            display: flex;
+            justify-content: flex-end;
+            align-items: right;
+
+        }
+
+        .logo img {
+            width:100px;
+        }
+
+        h1 {
+            width: auto;
+            font-size: 40px;
+            line-height: 48px;
+            font-weight: 600;
+            text-shadow: 4px 4px 4px #000000;
+            color: #ffffff;
+            
+        }
+
+        .aboutinfo p {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            margin-left: 10px;
+        }
+
+        
+    </style>
+
+<div class="aboutinfo">
+<p>This website was created for the purpose of the Term 4 Assessment HSC task. </br> It was made by Ryan Nesbit using the openly sourced flask template made by </br> fl0Zone as a base </p>
+</div>    
+
+</body>

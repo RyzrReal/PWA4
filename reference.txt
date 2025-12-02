@@ -17,6 +17,10 @@ https://www.w3schools.com/js/js_htmldom_eventlistener.asp
 https://www.tutorialrepublic.com/javascript-tutorial/javascript-event-listeners.php
 https://www.javascripttutorial.net/javascript-dom/javascript-events/
 https://www.digitalocean.com/community/tutorials/how-to-use-an-sqlite-database-in-a-flask-application
+https://www.geeksforgeeks.org/python/generating-dynamic-urls-in-flask/
+https://codezup.com/simplifying-flask-routing-with-dynamic-url-parameters/
+https://www.youtube.com/watch?v=mCy52I4exTU
+https://runebook.dev/en/articles/jinja/templates/index/jinja-filters.groupby
 
 texture/images:
 https://www.freepik.com/free-vector/realistic-wood-texture-design_22378669.htm#fromView=keyword&page=1&position=4&uuid=2edbb790-43fb-46f6-a0d4-c9c36b8583f0&query=Wood+plank+texture

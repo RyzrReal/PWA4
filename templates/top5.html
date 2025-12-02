@@ -9,9 +9,11 @@
 
     <nav>
         <ul>
-            <li><a href="{{ url_for('home') }}">Home</a></li>
-            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li>
-            <li><a href="{{ url_for('az') }}">A - Z</a></li>
+            <li><a href="{{ url_for('home') }}">Home</a></li> <!--Takes user to the home page-->
+            <li><a href="{{ url_for('selectedpicks') }}">Selected Picks</a></li> <!--Takes user to the Selected Picks page-->
+            <li><a href="{{ url_for('az') }}">A - Z</a></li> <!--Takes user to the A - Z page-->
+            <li><a href="{{ url_for('genre') }}">Genres</a></li> <!--Takes user to the genres page-->
+            <li><a href="{{ url_for('about') }}">About</a></li> <!--Takes user to the About page-->  
         </ul>
     </nav>
 
